@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fitness tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏃‍♂️FitTrack</h1>
+        <p>your personal fitness tracker</p>
+    </header>
+    <main class="container">
+        <h2>Daily Dashboard</h2>
+        <section class="progress-section">
+            <h2>Daily progress</h2>
+            <p>Steps Goal(10,000)</p>
+            <div class="progress">
+            <div id="stepsProgress"></div>
+            </div>
+            <p>Calories Goal(500)</p>
+            <div class="progress">
+                <div id="caloriesProgress"></div>
+            </div>
+        </section>
+        <p class="date" id="today"></p>
+        <section class="stats">
+            <div class="card">
+                <h3>👟Steps</h3>
+                <p id="steps">0</p>
+            </div>
+            <div class="card">
+                <h3>🔥Calories</h3>
+                <p id="calories">0</p>
+            </div>
+            <div class="card">
+                <h3>🏋️‍♂️Workout</h3>
+                <p id="duration">0 min</p>
+            </div>
+        </section>
+        <section class="form-section">
+            <h2>Add fitness activity</h2>
+            <form id="fitnessform">
+                <label>Activity Type</label>
+                <select id="activity" required>
+                    <option value="">Select Activity</option>
+                    <option value="Walking">Walking</option>
+                    <option value="Running">Running</option>
+                    <option value="Cycling">Cycling</option>
+                    <option value=" Yoga">Yoga</option>
+                    <option value="Workout">Workout</option>
+                </select>
+
+                <label>Steps</label>
+                <input type="number" id="inputsteps" min="0" placeholder="Enter steps" required>
+                <label>Calories Burned</label>
+                <input type="number" id="inputcalories" min="0" placeholder="Enter calories" required>
+                <label>Workout Duration(minutes)</label>
+                <input type="number" id="inputDuration" min="0" placeholder="Enter duration" required>
+                <button type="submit">Add Activity</button>
+                </form>
+        </section>
+        <section class="history">
+            <h2>Activity History</h2>
+            <div id="historylist">
+                <p>No activities added yet.</p>
+            </div>
+        </section>
+        <button id="resetBtn" class="reset">Reset All Data</button>
+    </main>
+    <footer>
+        <p>2026 FitTrack|Stay Health,Stay Active💚</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7f6;
+    color: #263b35;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #087f70, #20b486);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    width: 92%;
+    margin: 35px auto;
+}
+
+.container > h2 {
+    font-size: 27px;
+    color: #174b40;
+    margin-bottom: 8px;
+}
+
+.date {
+    color: #71817b;
+    margin-bottom: 25px;
+}
+
+/* Dashboard Cards */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #e8efeb;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 24px rgba(0,0,0,0.09);
+}
+
+.card h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+    color: #586b63;
+}
+
+.card p {
+    font-size: 32px;
+    font-weight: 700;
+    color: #119b7b;
+}
+
+/* Sections */
+.progress-section,
+.form-section,
+.history {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    border: 1px solid #e8efeb;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+h2 {
+    color: #174b40;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+/* Progress Bars */
+.progress-section p {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 18px 0 10px;
+}
+
+.progress {
+    width: 100%;
+    height: 13px;
+    background: #e8efeb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress div {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #119b7b, #48d6a0);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* Activity Form */
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px 20px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce6e1;
+    border-radius: 9px;
+    background: #fbfdfc;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #119b7b;
+    box-shadow: 0 0 0 3px rgba(17,155,123,0.12);
+}
+
+form button {
+    grid-column: 1 / -1;
+}
+
+/* Buttons */
+button {
+    background: #119b7b;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #087f65;
+    transform: translateY(-2px);
+}
+
+/* Activity History */
+.activity-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin: 14px 0;
+    background: #f4faf7;
+    border: 1px solid #e0eee7;
+    border-left: 5px solid #119b7b;
+    border-radius: 10px;
+}
+
+.activity-item p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.activity-item small {
+    color: #71817b;
+}
+
+.delete-btn {
+    background: #e74c4c;
+    padding: 10px 15px;
+}
+
+.delete-btn:hover {
+    background: #c93636;
+}
+
+.empty {
+    color: #82918a;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Reset Button */
+.reset {
+    width: 100%;
+    background: #e74c4c;
+    margin-top: 5px;
+}
+
+.reset:hover {
+    background: #c93636;
+}
+
+/* Footer */
+footer {
+    background: #173c34;
+    color: white;
+    text-align: center;
+    padding: 23px;
+    margin-top: 45px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 22px auto;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: 1;
+    }
+
+    .progress-section,
+    .form-section,
+    .history {
+        padding: 20px;
+    }
+
+    .activity-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .delete-btn {
+        width: 100%;
+    }
+}
